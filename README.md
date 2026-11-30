@@ -40,7 +40,8 @@ print("Decrypted:", decrypted)
 
 ### Output
 
-![alt text](<Screenshot 2026-11-21 143928.png>)
+<img width="1470" height="820" alt="image" src="https://github.com/user-attachments/assets/80f91d88-3df7-430d-8290-d4d466c26846" />
+
 
 
 ### Result
