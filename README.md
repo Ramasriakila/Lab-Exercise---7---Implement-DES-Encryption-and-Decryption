@@ -40,7 +40,8 @@ print("Decrypted:", decrypted)
 
 ### Output
 
-![alt text](<Screenshot 2026-11-21 143928.png>)
+(<Screenshot 2026-11-21 143928.png>)
+
 
 ### Result
 Thus, the **DES encryption and decryption algorithm was implemented successfully**, and the original plaintext was correctly recovered after decryption.
