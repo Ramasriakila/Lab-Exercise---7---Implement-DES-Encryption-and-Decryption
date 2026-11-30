@@ -40,7 +40,7 @@ print("Decrypted:", decrypted)
 
 ### Output
 
-(<Screenshot 2026-11-21 143928.png>)
+![alt text](<Screenshot 2026-11-21 143928.png>)
 
 
 ### Result
